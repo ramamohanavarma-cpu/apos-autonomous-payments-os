@@ -1,0 +1,23 @@
+[
+ {
+   "rail":"SWIFT",
+   "cost":8,
+   "latency":7,
+   "risk":3,
+   "liquidity":9
+ },
+ {
+   "rail":"RTP",
+   "cost":5,
+   "latency":2,
+   "risk":4,
+   "liquidity":7
+ },
+ {
+   "rail":"ACH",
+   "cost":2,
+   "latency":9,
+   "risk":5,
+   "liquidity":6
+ }
+]
